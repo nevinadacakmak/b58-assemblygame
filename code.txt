@@ -3,7 +3,6 @@
 # CSCB58 Winter 2025 Assembly Final Project
 # University of Toronto, Scarborough
 #
-# Student: Nevin Ada Cakmak, 100985646, utorid: cakmak, nevinada.cakmak@mail.utoronto.ca
 # # Bitmap Display Configuration:
 # - Unit width in pixels: 4
 # - Unit height in pixels: 4
@@ -18,11 +17,6 @@
 # 1. Multiple Levels, I have 6 levels
 # 2. Starting Menu, Select the option with W/S, and press 7
 # 3. Objects Move, the pickup objects move to the left and right
-#
-# # Link to video demonstration for final submission: 
-# - https://youtu.be/a4eeBAqVh_A
-# # Are you OK with us sharing the video with people outside course staff? 
-# - yes, the repo will be public after the final exam: https://github.com/nevinadacakmak/b58-assemblygame 
 #
 # # Any additional information that the TA needs to know:
 # - 'r' only restarts the game if the game did not end yet
